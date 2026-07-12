@@ -1,0 +1,28 @@
+# Flutter / Dart
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# macOS
+.DS_Store
+
+# Generated
+ios/Flutter/Flutter.podspec
+ios/Flutter/.last_build_id
+macos/Flutter/ephemeral/
+**/GeneratedPluginRegistrant.swift
+
+# Misc
+*.log
